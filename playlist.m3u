@@ -97,7 +97,35 @@ http://46.151.196.223:14456/
 #EXTINF:-1 tvg-id="combate" tvg-name="Combate" group-title="CANAIS DE TV",Combate
 http://46.151.196.223:14468/
  #EXTM3U
+# FILMES
+# Total: 26 itens
 
+Adrenalina Pura TV | https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
+AMC Latin America Brazil (720p) | http://170.83.49.66:8083/AMCHD/index.m3u8
+AXN (720p) | http://170.83.16.50/AXN/index.m3u8
+Classique TV (360p) | https://stmv1.srvif.com/classique/classique/playlist.m3u8
+Filmes Suspense | https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
+Ghost TV (712p) [Not 24/7] | https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8
+MyTime Movie Network Brazil (720p) | https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
+Pluto TV Bang Bang | https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8
+Pluto TV Cine Clássicos | https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
+Pluto TV Cine Comédia | https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
+Pluto TV Cine Comédia Romântica | https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8
+Pluto TV Cine Crime | https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
+Pluto TV Cine Drama | https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
+Pluto TV Cine Família | https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8
+Pluto TV Cine Inspiração | https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8
+Pluto TV Cine Romance | https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8
+Pluto TV Cine Sucessos | https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8
+Pluto TV Cine Terror | https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
+Pluto TV Ficção Científica | https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8
+Pluto TV Filmes Ação | https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8
+Pluto TV Filmes Aventura | https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
+Pluto TV Filmes de Luta | https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8
+Pluto TV Filmes Nacionais | https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8
+Pluto TV Netmovies | https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
+Pluto TV Terror Trash | https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
+Sony Movies (720p) | http://45.162.64.114/SONY_MOVIES/index.m3u8
 ##############################################
 ###### ANIME E TOKUSATSU = 13 Canais #########
 ##############################################
