@@ -204,63 +204,166 @@ https://jmp2.uk/plu-63988a50be012600070f5db3.m3u8
 ###### ANIMAÇÕES CLASSICAS E INFANTIL  = 4 Canais #######
 #########################################################
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",As Tartarugas Ninja - 24h
-https://jmp2.uk/plu-63dd5c904e83e700088fb68a.m3u8
+#EXTM3U
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Avatar - A Lenda De Aang - 24h
-https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8
+#EXTINF:-1 tvg-id="a03b" tvg-name="Canal a03b" group-title="Canais 181.78.197.59",Canal a03b
+http://181.78.197.59:8000/play/a03b/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Babyfirst
-https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8
+#EXTINF:-1 tvg-id="a03v" tvg-name="Canal a03v" group-title="Canais 181.78.197.59",Canal a03v
+http://181.78.197.59:8000/play/a03v/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Baby Shark - Pluto TV
-https://jmp2.uk/plu-63da6bcd60bc8f0008a5d364.m3u8
+#EXTINF:-1 tvg-id="a04e" tvg-name="Canal a04e" group-title="Canais 181.78.197.59",Canal a04e
+http://181.78.197.59:8000/play/a04e/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Bob Esponja - 24h
-https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
+#EXTINF:-1 tvg-id="a04i" tvg-name="Canal a04i" group-title="Canais 181.78.197.59",Canal a04i
+http://181.78.197.59:8000/play/a04i/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Cocoricó - 24h
-https://jmp2.uk/plu-62d969fd8451a30007f0fd94.m3u8
+#EXTINF:-1 tvg-id="a06a" tvg-name="Canal a06a" group-title="Canais 181.78.197.59",Canal a06a
+http://181.78.197.59:8000/play/a06a/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Gospel Cartoon
-https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
+#EXTINF:-1 tvg-id="a06t" tvg-name="Canal a06t" group-title="Canais 181.78.197.59",Canal a06t
+http://181.78.197.59:8000/play/a06t/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Desenhos Clássicos
-https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
+#EXTINF:-1 tvg-id="a06u" tvg-name="Canal a06u" group-title="Canais 181.78.197.59",Canal a06u
+http://181.78.197.59:8000/play/a06u/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Duck TV - 24h
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=7617
+#EXTINF:-1 tvg-id="a06v" tvg-name="Canal a06v" group-title="Canais 181.78.197.59",Canal a06v
+http://181.78.197.59:8000/play/a06v/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",El Reino Infantil - 24h
-https://amg17724-amg17724c3-tcl-br-10079.playouts.now.amagi.tv/playlist/amg17724-purodigitalandstudioslu-elreinoinfantilerpor-tclbr/playlist.m3u8
+#EXTINF:-1 tvg-id="a06w" tvg-name="Canal a06w" group-title="Canais 181.78.197.59",Canal a06w
+http://181.78.197.59:8000/play/a06w/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Inspetor Bugiganga - 24h
-https://d1si3n1st4nkgb.cloudfront.net/10000/88876020/hls/master.m3u8?ads.xumo_channelId=88876020
+#EXTINF:-1 tvg-id="a06x" tvg-name="Canal a06x" group-title="Canais 181.78.197.59",Canal a06x
+http://181.78.197.59:8000/play/a06x/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Jetsons TV - 24h
-https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8?hls_ctx=74s180z4
+#EXTINF:-1 tvg-id="a06y" tvg-name="Canal a06y" group-title="Canais 181.78.197.59",Canal a06y
+http://181.78.197.59:8000/play/a06y/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Junior TV
-https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
+#EXTINF:-1 tvg-id="a06z" tvg-name="Canal a06z" group-title="Canais 181.78.197.59",Canal a06z
+http://181.78.197.59:8000/play/a06z/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Kids
-https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8
+#EXTINF:-1 tvg-id="a07a" tvg-name="Canal a07a" group-title="Canais 181.78.197.59",Canal a07a
+http://181.78.197.59:8000/play/a07a/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Kids Club Pluto TV
-https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
+#EXTINF:-1 tvg-id="a07c" tvg-name="Canal a07c" group-title="Canais 181.78.197.59",Canal a07c
+http://181.78.197.59:8000/play/a07c/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",O Reino Infantil
-https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8
+#EXTINF:-1 tvg-id="a07d" tvg-name="Canal a07d" group-title="Canais 181.78.197.59",Canal a07d
+http://181.78.197.59:8000/play/a07d/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Os Padrinhos Mágicos - 24h
-https://jmp2.uk/plu-63221e41af69b500076f84e7.m3u8
+#EXTINF:-1 tvg-id="a07e" tvg-name="Canal a07e" group-title="Canais 181.78.197.59",Canal a07e
+http://181.78.197.59:8000/play/a07e/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Ministério Infantil
-https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
+#EXTINF:-1 tvg-id="a07f" tvg-name="Canal a07f" group-title="Canais 181.78.197.59",Canal a07f
+http://181.78.197.59:8000/play/a07f/index.m3u8
 
-#EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",MojiTV
-https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992140&ads.xumo_streamId=99992140&ads.channelId=99992140&ads.csid=lgchannels_br_odmediabrazil_ssai&ads.channelName=odmediabrazil_br&ads.xumo_contentName=ODMediaBrazil&ads.xumo_contentId=3193&ads.xumo_providerName=ODMediaBrazil&ads.xumo_providerId=3193&ads.content_category=IAB6&ads.content_genre=kids&ads.content_language=pt&ads.content_rating=tv-g&ads.coppa=1&ads.did=[IFA]&ads.is_lat=[LMT]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.appName=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_version=[APP_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_storeurl=[APP_STOREURL]
+#EXTINF:-1 tvg-id="a07g" tvg-name="Canal a07g" group-title="Canais 181.78.197.59",Canal a07g
+http://181.78.197.59:8000/play/a07g/index.m3u8
 
+#EXTINF:-1 tvg-id="a07h" tvg-name="Canal a07h" group-title="Canais 181.78.197.59",Canal a07h
+http://181.78.197.59:8000/play/a07h/index.m3u8
+
+#EXTINF:-1 tvg-id="a07j" tvg-name="Canal a07j" group-title="Canais 181.78.197.59",Canal a07j
+http://181.78.197.59:8000/play/a07j/index.m3u8
+
+#EXTINF:-1 tvg-id="a07k" tvg-name="Canal a07k" group-title="Canais 181.78.197.59",Canal a07k
+http://181.78.197.59:8000/play/a07k/index.m3u8
+
+#EXTINF:-1 tvg-id="a07l" tvg-name="Canal a07l" group-title="Canais 181.78.197.59",Canal a07l
+http://181.78.197.59:8000/play/a07l/index.m3u8
+
+#EXTINF:-1 tvg-id="a07m" tvg-name="Canal a07m" group-title="Canais 181.78.197.59",Canal a07m
+http://181.78.197.59:8000/play/a07m/index.m3u8
+
+#EXTINF:-1 tvg-id="a07n" tvg-name="Canal a07n" group-title="Canais 181.78.197.59",Canal a07n
+http://181.78.197.59:8000/play/a07n/index.m3u8
+
+#EXTINF:-1 tvg-id="a07p" tvg-name="Canal a07p" group-title="Canais 181.78.197.59",Canal a07p
+http://181.78.197.59:8000/play/a07p/index.m3u8
+
+#EXTINF:-1 tvg-id="a07q" tvg-name="Canal a07q" group-title="Canais 181.78.197.59",Canal a07q
+http://181.78.197.59:8000/play/a07q/index.m3u8
+
+#EXTINF:-1 tvg-id="a07r" tvg-name="Canal a07r" group-title="Canais 181.78.197.59",Canal a07r
+http://181.78.197.59:8000/play/a07r/index.m3u8
+
+#EXTINF:-1 tvg-id="a07s" tvg-name="Canal a07s" group-title="Canais 181.78.197.59",Canal a07s
+http://181.78.197.59:8000/play/a07s/index.m3u8
+
+#EXTINF:-1 tvg-id="a07u" tvg-name="Canal a07u" group-title="Canais 181.78.197.59",Canal a07u
+http://181.78.197.59:8000/play/a07u/index.m3u8
+
+#EXTINF:-1 tvg-id="a07v" tvg-name="Canal a07v" group-title="Canais 181.78.197.59",Canal a07v
+http://181.78.197.59:8000/play/a07v/index.m3u8
+
+#EXTINF:-1 tvg-id="a07w" tvg-name="Canal a07w" group-title="Canais 181.78.197.59",Canal a07w
+http://181.78.197.59:8000/play/a07w/index.m3u8
+
+#EXTINF:-1 tvg-id="a07x" tvg-name="Canal a07x" group-title="Canais 181.78.197.59",Canal a07x
+http://181.78.197.59:8000/play/a07x/index.m3u8
+
+#EXTINF:-1 tvg-id="a07z" tvg-name="Canal a07z" group-title="Canais 181.78.197.59",Canal a07z
+http://181.78.197.59:8000/play/a07z/index.m3u8
+
+#EXTINF:-1 tvg-id="a08a" tvg-name="Canal a08a" group-title="Canais 181.78.197.59",Canal a08a
+http://181.78.197.59:8000/play/a08a/index.m3u8
+
+#EXTINF:-1 tvg-id="a08c" tvg-name="Canal a08c" group-title="Canais 181.78.197.59",Canal a08c
+http://181.78.197.59:8000/play/a08c/index.m3u8
+
+#EXTINF:-1 tvg-id="a08d" tvg-name="Canal a08d" group-title="Canais 181.78.197.59",Canal a08d
+http://181.78.197.59:8000/play/a08d/index.m3u8
+
+#EXTINF:-1 tvg-id="a08e" tvg-name="Canal a08e" group-title="Canais 181.78.197.59",Canal a08e
+http://181.78.197.59:8000/play/a08e/index.m3u8
+
+#EXTINF:-1 tvg-id="a08f" tvg-name="Canal a08f" group-title="Canais 181.78.197.59",Canal a08f
+http://181.78.197.59:8000/play/a08f/index.m3u8
+
+#EXTINF:-1 tvg-id="a08g" tvg-name="Canal a08g" group-title="Canais 181.78.197.59",Canal a08g
+http://181.78.197.59:8000/play/a08g/index.m3u8
+
+#EXTINF:-1 tvg-id="a08h" tvg-name="Canal a08h" group-title="Canais 181.78.197.59",Canal a08h
+http://181.78.197.59:8000/play/a08h/index.m3u8
+
+#EXTINF:-1 tvg-id="a08s" tvg-name="Canal a08s" group-title="Canais 181.78.197.59",Canal a08s
+http://181.78.197.59:8000/play/a08s/index.m3u8
+
+#EXTINF:-1 tvg-id="a08x" tvg-name="Canal a08x" group-title="Canais 181.78.197.59",Canal a08x
+http://181.78.197.59:8000/play/a08x/index.m3u8
+
+#EXTINF:-1 tvg-id="a09e" tvg-name="Canal a09e" group-title="Canais 181.78.197.59",Canal a09e
+http://181.78.197.59:8000/play/a09e/index.m3u8
+
+#EXTINF:-1 tvg-id="a09f" tvg-name="Canal a09f" group-title="Canais 181.78.197.59",Canal a09f
+http://181.78.197.59:8000/play/a09f/index.m3u8
+
+#EXTINF:-1 tvg-id="a09g" tvg-name="Canal a09g" group-title="Canais 181.78.197.59",Canal a09g
+http://181.78.197.59:8000/play/a09g/index.m3u8
+
+#EXTINF:-1 tvg-id="a09j" tvg-name="Canal a09j" group-title="Canais 181.78.197.59",Canal a09j
+http://181.78.197.59:8000/play/a09j/index.m3u8
+
+#EXTINF:-1 tvg-id="a09k" tvg-name="Canal a09k" group-title="Canais 181.78.197.59",Canal a09k
+http://181.78.197.59:8000/play/a09k/index.m3u8
+
+#EXTINF:-1 tvg-id="a09l" tvg-name="Canal a09l" group-title="Canais 181.78.197.59",Canal a09l
+http://181.78.197.59:8000/play/a09l/index.m3u8
+
+#EXTINF:-1 tvg-id="a09p" tvg-name="Canal a09p" group-title="Canais 181.78.197.59",Canal a09p
+http://181.78.197.59:8000/play/a09p/index.m3u8
+
+#EXTINF:-1 tvg-id="a09q" tvg-name="Canal a09q" group-title="Canais 181.78.197.59",Canal a09q
+http://181.78.197.59:8000/play/a09q/index.m3u8
+
+#EXTINF:-1 tvg-id="a09r" tvg-name="Canal a09r" group-title="Canais 181.78.197.59",Canal a09r
+http://181.78.197.59:8000/play/a09r/index.m3u8
+
+#EXTINF:-1 tvg-id="a09s" tvg-name="Canal a09s" group-title="Canais 181.78.197.59",Canal a09s
+http://181.78.197.59:8000/play/a09s/index.m3u8
+
+#EXTINF:-1 tvg-id="a09t" tvg-name="Canal a09t" group-title="Canais 181.78.197.59",Canal a09t
+http://181.78.197.59:8000/play/a09t/index.m3u8
 #EXTINF:-1 group-title="ANIMAÇÕES CLASSICAS E INFANTIL",Moranguinho
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/15d2d4a8f740492cb0f81cbb1feb5123/playlist.m3u8
 
