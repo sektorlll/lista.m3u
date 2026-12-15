@@ -192,13 +192,13 @@ http://181.78.197.59:8000/play/a04e/index.m3u8
 #EXTINF:-1 tvg-id="a04i" tvg-name="Canal a04i" group-title="Canais 181.78.197.59",Canal a04i
 http://181.78.197.59:8000/play/a04i/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN7 tvg-name="ESPN7" group-title="Canais 181.78.197.59",Canal a06a
-http://181.78.197.59:8000/play/a06a/index.m3u8
+#EXTINF:-1 tvg-id="G Premier" tvg-name="G premier" group-title="FILMES",G Premier
+http://181.78.197.59:8000/play/a07a/index.m3u8
 
 #EXTINF:-1 tvg-id="a06t" tvg-name="Canal a06t" group-title="Canais 181.78.197.59",Canal a06t
 http://181.78.197.59:8000/play/a06t/index.m3u8
 
-#EXTINF:-1 tvg-id="Animal Planet" tvg-name="Animal Planet" group-title="Canais 181.78.197.59",Canal a06u
+#EXTINF:-1 tvg-id="Animal Planet" tvg-name="Animal Planet" group-title="DOCUMENTARIO",Animal Planet
 http://181.78.197.59:8000/play/a06u/index.m3u8
 
 #EXTINF:-1 tvg-id="a06v" tvg-name="Canal a06v" group-title="Canais 181.78.197.59",Canal a06v
@@ -273,7 +273,7 @@ http://181.78.197.59:8000/play/a07v/index.m3u8
 #EXTINF:-1 tvg-id="a07w" tvg-name="Canal a07w" group-title="Canais 181.78.197.59",Canal a07w
 http://181.78.197.59:8000/play/a07w/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal Drama" tvg-name="Canal Drama" group-title="Canais 181.78.197.59",Canal a07x
+#EXTINF:-1 tvg-id="Canal D" tvg-name="Canal D" group-title="FILMES",Canal D
 http://181.78.197.59:8000/play/a07x/index.m3u8
 
 #EXTINF:-1 tvg-id="a07z" tvg-name="Canal a07z" group-title="Canais 181.78.197.59",Canal a07z
@@ -285,10 +285,10 @@ http://181.78.197.59:8000/play/a08a/index.m3u8
 #EXTINF:-1 tvg-id="a08c" tvg-name="Canal a08c" group-title="Canais 181.78.197.59",Canal a08c
 http://181.78.197.59:8000/play/a08c/index.m3u8
 
-#EXTINF:-1 tvg-id="a08d" tvg-name="Canal a08d" group-title="Canais 181.78.197.59",Canal a08d
-http://181.78.197.59:8000/play/a08d/index.m3u8
+#EXTINF:-1 tvg-id="DHE filmes" tvg-name="DHE filmes" group-title="FILMES",DHE filmes
+http://181.78.197.59:8000/play/a08e/index.m3u8
 
-#EXTINF:-1 tvg-id="Concert music" tvg-name="Canal concert music" group-title="Canais 181.78.197.59",Canal a08e
+#EXTINF:-1 tvg-id="DHE filmes" tvg-name="Concert" group-title="Musicas",Concert
 http://181.78.197.59:8000/play/a08e/index.m3u8
 
 #EXTINF:-1 tvg-id="a08f" tvg-name="Canal a08f" group-title="Canais 181.78.197.59",Canal a08f
@@ -306,7 +306,7 @@ http://181.78.197.59:8000/play/a08s/index.m3u8
 #EXTINF:-1 tvg-id="a08x" tvg-name="Canal a08x" group-title="Canais 181.78.197.59",Canal a08x
 http://181.78.197.59:8000/play/a08x/index.m3u8
 
-#EXTINF:-1 tvg-id="Space" tvg-name="Canal Space" group-title="Canais 181.78.197.59",Canal a09e
+#EXTINF:-1 tvg-id="Space" tvg-name="Space" group-title="FILMES",Space
 http://181.78.197.59:8000/play/a09e/index.m3u8
 
 #EXTINF:-1 tvg-id="a09f" tvg-name="Canal a09f" group-title="Canais 181.78.197.59",Canal a09f
@@ -321,7 +321,7 @@ http://181.78.197.59:8000/play/a09j/index.m3u8
 #EXTINF:-1 tvg-id="a09k" tvg-name="Canal a09k" group-title="Canais 181.78.197.59",Canal a09k
 http://181.78.197.59:8000/play/a09k/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN Premium" tvg-name="Canal a09l" group-title="Canais 181.78.197.59",Canal a09l
+#EXTINF:-1 tvg-id="ESPN premium" tvg-name="ESPN premium" group-title="ESPORTES",ESPN premium
 http://181.78.197.59:8000/play/a09l/index.m3u8
 
 #EXTINF:-1 tvg-id="a09p" tvg-name="Canal a09p" group-title="Canais 181.78.197.59",Canal a09p
