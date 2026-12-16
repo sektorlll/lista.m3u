@@ -288,8 +288,8 @@ http://181.78.197.59:8000/play/a08a/index.m3u8
 #EXTINF:-1 tvg-id="a08c" tvg-name="Canal a08c" group-title="Canais 181.78.197.59",Canal a08c
 http://181.78.197.59:8000/play/a08c/index.m3u8
 
-#EXTINF:-1 tvg-id="DHE filmes" tvg-name="DHE filmes" group-title="FILMES",DHE filmes
-http://181.78.197.59:8000/play/a08e/index.m3u8
+#EXTINF:-1 tvg-id="DHE filmes" tvg-name="DHE " group-title="FILMES",DHE filmes
+http://181.78.197.59:8000/play/a08d/index.m3u8
 
 #EXTINF:-1 tvg-id="DHE filmes" tvg-name="Concert" group-title="Musicas",Concert
 http://181.78.197.59:8000/play/a08e/index.m3u8
