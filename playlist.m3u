@@ -9,7 +9,6 @@ https://cdn-5.nxplay.com.br/HALLOBRASIL/tracks-v1a1/mono.m3u8?token=15732f12901f
 #EXTINF:-1 group-title="Musicas", 30A Music
 https://30a-tv.com/feeds/720p/6.m3u8
 
-#EXTM3U
 #EXTINF:-1 tvg-name="Canal" group-title="TV",Canal
 http://127.0.0.1:42437/3llohwk4g9/kwf099q30o/1168918.ts
 
@@ -87,7 +86,7 @@ https://super-cdn.link/bandnews/index.m3u8
 #EXTM3U
 
 #EXTINF:-1 tvg-id="cancaonova" tvg-name="Canção Nova" group-title="CANAIS DE TV",Canção Nova
-http://46.151.196.223:14225/
+http://u1fgo9ehgr.hurocifesegep.info:80/series/TouroVod-rkG5qxy0t3/KKEktg3OjD/184257.mp4?token=GhsKU0tYEANGXwUKUApSVwEEXAEMBlEEUgMHV1sJAlNQC1cCDQAFClREHhESTERRVl47X1FHDgJZBFQBDxwWQhJcEG1RVBADRlUCClUMBwwVH0ZCXAhREVsBUQ0PBw0CWQBUHhpAW11GXBAAVQwABQQERhoXAExHBEIIVVRvUFIXUAFXGgoQG0hEXV0+XFNZVl0AFA9HBBFNEg9HSBIOWRRVDh4aUltNFgdGVkMCFAcHBVQUGUdXXBReEkZBEg4VI2tAHhpVSk0BCEFaDlYUDhVeFAIXSRZaEm8UUUtERlIAVAdAGgoQCUZKEF4AQGlXWF0KU1YRXVwPQ0QOGgEWG0NUDVxRRF1LOxZbV0MCWEFbXxk=
 
 #EXTINF:-1 tvg-id="redevida" tvg-name="Rede Vida" group-title="CANAIS DE TV",Rede Vida
 http://46.151.196.223:14244/
