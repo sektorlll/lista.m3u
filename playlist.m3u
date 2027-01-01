@@ -83,7 +83,38 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
 #EXTINF:-1 group-title="Notícias",Band News
 https://super-cdn.link/bandnews/index.m3u8
-#EXTM3U
+
+#EXTINF:-1 tvg-name="Canal 1" group-title="Canais",Canal 1
+http://79.127.238.228:14057/
+#EXTINF:-1 tvg-name="Canal 2" group-title="Canais",Canal 2
+http://79.127.238.228:14093/
+#EXTINF:-1 tvg-name="Canal 3" group-title="Canais",Canal 3
+http://79.127.238.228:14157/
+#EXTINF:-1 tvg-name="Canal 4" group-title="Canais",Canal 4
+http://79.127.238.228:14172/
+#EXTINF:-1 tvg-name="Canal 5" group-title="Canais",Canal 5
+http://79.127.238.228:14173/
+#EXTINF:-1 tvg-name="Canal 6" group-title="Canais",Canal 6
+http://79.127.238.228:14175/
+#EXTINF:-1 tvg-name="Canal 7" group-title="Canais",Canal 7
+http://79.127.238.228:14298/
+#EXTINF:-1 tvg-name="Canal 8" group-title="Canais",Canal 8
+http://79.127.238.228:14402/
+#EXTINF:-1 tvg-name="Canal 9" group-title="Canais",Canal 9
+http://79.127.238.228:14433/
+#EXTINF:-1 tvg-name="Canal 10" group-title="Canais",Canal 10
+http://79.127.238.228:14455/
+#EXTINF:-1 tvg-name="Canal 11" group-title="Canais",Canal 11
+http://79.127.238.228:14551/
+#EXTINF:-1 tvg-name="Canal 12" group-title="Canais",Canal 12
+http://79.127.238.228:14563/
+#EXTINF:-1 tvg-name="Canal 13" group-title="Canais",Canal 13
+http://79.127.238.228:14592/
+#EXTINF:-1 tvg-name="Canal 14" group-title="Canais",Canal 14
+http://79.127.238.228:14629/
+#EXTINF:-1 tvg-name="Canal 15" group-title="Canais",Canal 15
+http://79.127.238.228:14647/
+
 
 #EXTINF:-1 tvg-id="cancaonova" tvg-name="Pablo e Luisão" group-title="SERIES DE TV",Pablo e Luisão
 http://u1fgo9ehgr.hurocifesegep.info:80/series/TouroVod-rkG5qxy0t3/KKEktg3OjD/184257.mp4?token=GhsKU0tYEANGXwUKUApSVwEEXAEMBlEEUgMHV1sJAlNQC1cCDQAFClREHhESTERRVl47X1FHDgJZBFQBDxwWQhJcEG1RVBADRlUCClUMBwwVH0ZCXAhREVsBUQ0PBw0CWQBUHhpAW11GXBAAVQwABQQERhoXAExHBEIIVVRvUFIXUAFXGgoQG0hEXV0+XFNZVl0AFA9HBBFNEg9HSBIOWRRVDh4aUltNFgdGVkMCFAcHBVQUGUdXXBReEkZBEg4VI2tAHhpVSk0BCEFaDlYUDhVeFAIXSRZaEm8UUUtERlIAVAdAGgoQCUZKEF4AQGlXWF0KU1YRXVwPQ0QOGgEWG0NUDVxRRF1LOxZbV0MCWEFbXxk=
