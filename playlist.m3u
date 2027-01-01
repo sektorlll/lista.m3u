@@ -6,6 +6,9 @@ http://200.77.176.130:8000/udp/224.0.0.1:49152
 #EXTINF:-1 group-title="Filme", Hallo Brasil
 https://cdn-5.nxplay.com.br/HALLOBRASIL/tracks-v1a1/mono.m3u8?token=15732f12901fe82f4cdb923910a76e2f42ef96a3-7f0dfecc882e5b03af26e1f554919d51-1731305420-1731262220
 
+#EXTINF:-1,Sony Movies
+http://170.83.16.50/SONY_MOVIES/index.m3u8
+
 #EXTINF:-1 group-title="Musicas", 30A Music
 https://30a-tv.com/feeds/720p/6.m3u8
 
