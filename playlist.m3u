@@ -1140,3 +1140,188 @@ https://tvevangelizar.brasilstream.com.br/hls/tvevangelizar/index.m3u8
 https://video09.logicahost.com.br/paieterno/paieterno/chunklist.m3u8
 
 #EXTINF:-1 group-title="RELIGIOSO",Universal TV
+https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/chunklist_1335d542-ff81-4504-950a-3f114cc082ff.m3u8
+
+##############################################
+###### VARIEDADES ############################
+##############################################
+
+#EXTINF:-1 group-title="VARIEDADES",Adesso TV
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Assim é Portugal TV
+https://alanza.iptv2022.com/ASSIME_PORTUGAL_TV/index.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Canal 25
+https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Canal 38 News Vale Notícias
+https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Caravelas TV
+https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/chunklist_w233430105.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Central TV
+https://tv01.zas.media:1936/centraltvweb/centraltvweb/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Chroma TV
+https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Com Brasil
+https://br5093.streamingdevideo.com.br/abc/abc/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Comedy Central - Pluto
+http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5f357e91b18f0b00073583d2/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
+
+#EXTINF:-1 group-title="VARIEDADES",Cultne TV
+https://edge-fast3.evrideo.tv/231ed5ca-94a1-466e-94fd-4cf831fcdd2f_1000027150_HLS/manifest.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",D+TV
+https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Demand Africa
+https://demandafrica-por-samsungbr.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Elytv
+https://stmv1.srvsite.com/ely/ely/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Entorno Sul Web TV
+https://video01.kshost.com.br/manoel2072/manoel2072/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Estilo TV
+https://stmv8.samcast.com.br/tvestilo/tvestilo/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",EuTV
+https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",FailArmy
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f5141c1605ddf000748eb1b/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1
+
+#EXTINF:-1 group-title="VARIEDADES",FailArmy 2
+https://failarmy-international-br.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",ISTV
+https://stmv1.srvstm.com/sistema7933/sistema7933/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Just For Laughs Gags
+https://distributionsjustepourrire-justforlaughsgags-1-br.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Liberdade TV
+https://stmv1.srvif.com/washington/washington/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Livre TV
+https://video02.logicahost.com.br/livretv/livretv/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Master Show TV
+http://mastershowtv.videovox.pw/master6123/master6123/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",MTV Are You The One?
+http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5f6108d8cc331900075e98e4/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D
+
+#EXTINF:-1 group-title="VARIEDADES",MTV Pluto TV
+http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5f1212fb81e85c00077ae9ef/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D
+
+#EXTINF:-1 group-title="VARIEDADES",Novo Tempo
+https://stream.live.novotempo.com/tv/smil:tvnovotempo.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Paisagens
+https://lotus.stingray.com/manifest/naturescape-a003s-montreal/samsungbr/master.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Pet Lovers TV
+https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Play TV
+https://isaocorp.cloudecast.com/playtv/index.fmp4.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Poop TV
+https://stream.ichibantv.com:3522/hybrid/play.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Rede Metrópole
+https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Sol Brasil
+https://video01.soultv.com.br/solbrasil/solbrasil/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Sony One Shark Tank
+https://spt-sonyonesharktankbrasil-1-br.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Sou TV
+https://vdo1.audiostream.com.br:3010/live/soutvlive.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TCM 10
+https://live.tcm10.com.br/tcm10hd/stream.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Trace Brasil
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=3298
+
+#EXTINF:-1 group-title="VARIEDADES",TV A Folha
+https://video01.logicahost.com.br/tvafolha/tvafolha/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Aracati
+https://video04.logicahost.com.br/tvaracati/tvaracati/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Artes
+https://stmv7.samcast.com.br/luca8510/luca8510/playlist.m3u8?hls_ctx=08033327
+
+#EXTINF:-1 group-title="VARIEDADES",TV Brasil Hits
+https://video01.logicahost.com.br/brasilhits/brasilhits/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV BRICS
+https://porbrics.mediacdn.ru/cdn/brics/portuguese/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Carioca NET Internacional
+https://video04.logicahost.com.br/cariocainternacional/cariocainternacional/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Cidade Canal 9
+https://video09.logicahost.com.br/tvcidade/tvcidade/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Diário Do Sertão
+https://5ffab78b24f94.streamlock.net/pdsertaotv/pdsertaotv/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Do Povo
+https://video01.logicahost.com.br/tvdopovo1/tvdopovo1/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Galega
+https://cdn.jmvstream.com/w/LVW-8538/LVW8538_KBtZ9UMIZn/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Japi
+https://stmv1.paineltv.net/tvjapi/tvjapi/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Max
+https://video09.logicahost.com.br/tvmax/tvmax/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Max 90
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-15538/playlist/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Metrópole
+https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV MOM
+https://srv1.zcast.com.br/tvmon/tvmon/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Osório News
+https://stmv1.srvstm.com/demo2573/demo2573/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Pantanal MS
+https://59d39900ebfb8.streamlock.net/tvpantanalms/tvpantanalms/chunklist_w1904687316.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Rio Madeira
+https://stmv1.srvif.com/tvriomadeira/tvriomadeira/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Sim Cachoeiro
+https://5cf4a2c2512a2.streamlock.net:443/8104/8104/playlist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TV Vianney
+https://58c8a6b3c74e2.streamlock.net:1936/paroquiavianney/smil:paroquiavianney.smil/chunklist_w919877190_b1000000_slen.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",TVideo News
+https://video01.logicahost.com.br/tvideonews/tvideonews/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Via Morena
+https://5ad482a77183d.streamlock.net/cleuzaviamorena.com/cleuzaviamorena.com/chunklist.m3u8
+
+#EXTINF:-1 group-title="VARIEDADES",Web TV Progresso
+https://5a0c3936c25c8.streamlock.net/oprogressotvstation/oprogressotvstation/chunklist.m3u8
